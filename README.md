@@ -13,9 +13,6 @@ Software Engineer studying at the University of Surrey.
 
 ---
 
-### 📊 Stats
-
-[![Ethan's GitHub stats](https://github-stats-extended.vercel.app/api?username=x12o4)](https://github.com/stats-organization/github-stats-extended)
 
 
 
