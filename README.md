@@ -15,7 +15,7 @@ Software Engineer studying at the University of Surrey.
 
 ### 📊 Stats
 
-[GitHub Streak](https://streak-stats.demolab.com?user=x12o4&theme=gruvbox&border_radius=4.5)
+[![Ethan's GitHub stats](https://github-stats-extended.vercel.app/api?username=x12o4)](https://github.com/stats-organization/github-stats-extended)
 
 
 
